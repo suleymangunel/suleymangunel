@@ -1,6 +1,6 @@
-# Hi, I'm Süleyman 👋
-
-I'm a **solution architect** with 20+ years of experience bridging software engineering, embedded systems and AI. I've been writing software since 1992, and I build hardware now and then. I like solutions where physical hardware meets intelligent software, so these days I work mostly on **embedded edge systems, AI agents and MCP**.
+<p align="center">
+  <img src="profile-banner.png" alt="Hi, I'm Süleyman 👋 — I'm a solution architect with 20+ years of experience bridging software engineering, embedded systems and AI. I've been writing software since 1992, and I build hardware now and then. I like solutions where physical hardware meets intelligent software, so these days I work mostly on embedded edge systems, AI agents and MCP." width="100%">
+</p>
 
 📍 Eskişehir, Turkey &nbsp;·&nbsp; [![LinkedIn](https://img.shields.io/badge/LinkedIn-suleymangunel-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/suleymangunel/)
 
