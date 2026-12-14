@@ -2,7 +2,7 @@
 
 I've been writing software since the 1990s, and I build hardware now and then. These days I work on **embedded firmware and AI agents**, mostly where the two meet.
 
-📍 Eskişehir, Turkey · 🌐 [suleymangunel.com](https://suleymangunel.com)
+📍 Eskişehir, Turkey · 💼 [LinkedIn](https://www.linkedin.com/in/suleymangunel/)
 
 ---
 
@@ -36,4 +36,4 @@ It's firmware for an ESP32-S3 AMOLED watch that runs an **MCP server on the watc
 
 ## 🤝 Get in touch
 
-Questions about MCPWatch, or want to build something with an MCP server? Open an issue on the repo or find me through [my website](https://suleymangunel.com).
+Questions about MCPWatch, or want to build something with an MCP server? Open an issue on the repo or find me on [LinkedIn](https://www.linkedin.com/in/suleymangunel/).
