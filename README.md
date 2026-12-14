@@ -20,7 +20,7 @@ It's firmware for an ESP32-S3 AMOLED watch that runs an **MCP server on the watc
 
 | Project | What it is |
 |---|---|
-| [**mcp-oauth-google**](https://github.com/suleymangunel/mcp-oauth-google) | Python package that adds Google OAuth sign-in and access control to an MCP server. |
+| [**mcp-oauth-google**](https://github.com/suleymangunel/mcp-oauth-google) | Python module that adds Google sign-in (OAuth2) and an email allow-list to an MCP server. |
 | [**ePaperV2**](https://github.com/suleymangunel/ePaperV2) | ESP-IDF + LVGL driver for Waveshare 1.54" v2 and 2.13" v4 e-paper displays. |
 | [**F16-Cockpit-PSC**](https://github.com/suleymangunel/F16-Cockpit-PSC) | C controller for the I/O chassis and power supplies of an F-16 cockpit simulator. |
 
