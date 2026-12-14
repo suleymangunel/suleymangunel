@@ -1,8 +1,8 @@
 # Hi, I'm Süleyman 👋
 
-I've been writing software since the 1990s, and I build hardware now and then. These days I work on **embedded firmware and AI agents**, mostly where the two meet.
+I've been writing software since 1992, and I build hardware now and then. Over the years that has meant enterprise systems, field devices and simulators. These days I work on **embedded firmware and AI agents**, mostly where the two meet.
 
-📍 Eskişehir, Turkey · 💼 [LinkedIn](https://www.linkedin.com/in/suleymangunel/)
+📍 Eskişehir, Turkey &nbsp;·&nbsp; [![LinkedIn](https://img.shields.io/badge/LinkedIn-suleymangunel-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/suleymangunel/)
 
 ---
 
@@ -26,14 +26,29 @@ It's firmware for an ESP32-S3 AMOLED watch that runs an **MCP server on the watc
 
 ---
 
+## 🧭 Background
+
+- **Simulators and embedded:** support and embedded development for flight simulators, using C++ and Qt on Raspberry Pi and Linux.
+- **Enterprise systems:** led ERP and OSS delivery projects for public-sector customers. Before that, spent years as CTO of a gas distribution company, rebuilding billing and field meter reading on C#/.NET, Oracle and SQL Server.
+- **Field devices:** mobile and handheld software since the Windows Mobile days, including [SIMan](https://github.com/suleymangunel/SIMan), a SIM card manager.
+
+---
+
+## ✍️ Writing
+
+I write about MCP and AI agents on LinkedIn, in English and Turkish. Recent topics include running a FastMCP server on Google Colab and connecting it to ChatGPT, securing MCP servers with Google OAuth2, and how MCP and Agent Skills complement each other. [Follow along on LinkedIn](https://www.linkedin.com/in/suleymangunel/).
+
+---
+
 ## 🧰 What I work with
 
-**Languages:** C · Python · C# · Delphi · QuickBASIC (yes, really)
-**Embedded:** ESP32-S3 · ESP-IDF · FreeRTOS · LVGL · BLE
-**AI & protocols:** MCP · Claude Code · Codex
+**Languages:** C · C++ · Python · C# · Java · Delphi · SQL
+**Embedded:** ESP32-S3 · ESP-IDF · FreeRTOS · LVGL · BLE · Raspberry Pi · Qt
+**AI & protocols:** MCP · FastMCP · Claude Code · Codex
+**Data:** Oracle · SQL Server · SQLite
 
 ---
 
 ## 🤝 Get in touch
 
-Questions about MCPWatch, or want to build something with an MCP server? Open an issue on the repo or find me on [LinkedIn](https://www.linkedin.com/in/suleymangunel/).
+Questions about MCPWatch, or want to build something with an MCP server? Open an issue on the repo or message me on [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/suleymangunel/).
