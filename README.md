@@ -40,6 +40,7 @@ My open-source work is mostly MIT-licensed.
 
 - **Simulators and embedded:** support and embedded development for flight simulators, using C++ and Qt on Raspberry Pi and Linux.
 - **Enterprise systems:** led nationwide ERP and OSS delivery projects for public-sector customers, and built an HR decision-support system on Python, scikit-learn and FastAPI. Before that, spent years as CTO of a gas distribution company, rebuilding billing and field meter reading on C#/.NET, Oracle and SQL Server.
+- **Online billing for a natural gas utility:** Moved field billing from offline to online, at a scale of tens of thousands of invoices a month. Built the Casio IT-9000 handheld client and the server side. [Read the case study](https://github.com/suleymangunel/OnlineBillingMobileClient).
 - **Infrastructure:** virtualization (Hyper-V, VMware) and high-availability setups for enterprise deployments.
 - **Field devices:** mobile and handheld software since the Windows Mobile days, including [SIMan](https://github.com/suleymangunel/SIMan), a SIM card manager.
 
