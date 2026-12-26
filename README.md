@@ -23,7 +23,7 @@ It's firmware for an ESP32-S3 AMOLED watch that runs an **MCP server on the watc
 | [**mcp-oauth-google**](https://github.com/suleymangunel/mcp-oauth-google) | Python module that adds Google sign-in (OAuth2) and an email allow-list to an MCP server. |
 | [**ePaperV2**](https://github.com/suleymangunel/ePaperV2) | ESP-IDF + LVGL driver for Waveshare 1.54" v2 and 2.13" v4 e-paper displays. |
 | [**F16-Cockpit-PSC**](https://github.com/suleymangunel/F16-Cockpit-PSC) | C controller for the I/O chassis and power supplies of an F-16 cockpit simulator. |
-| [**OnlineBillingMobileClient**](https://github.com/suleymangunel/OnlineBillingMobileClient) | Case study (2012): online field billing for a natural gas utility on Casio IT-9000 handhelds, in C# / .NET Compact Framework. |
+| [**OnlineBillingMobileClient**](https://github.com/suleymangunel/OnlineBillingMobileClient) | How I moved a natural gas company's field billing online in 2012, on Casio IT-9000 handhelds that weren't on sale in Turkey yet. C# / .NET Compact Framework. |
 
 My open-source work is mostly MIT-licensed.
 
@@ -41,7 +41,7 @@ My open-source work is mostly MIT-licensed.
 
 - **Simulators and embedded:** support and embedded development for flight simulators, using C++ and Qt on Raspberry Pi and Linux.
 - **Enterprise systems:** led nationwide ERP and OSS delivery projects for public-sector customers, and built an HR decision-support system on Python, scikit-learn and FastAPI. Before that, spent years as CTO of a gas distribution company, rebuilding billing and field meter reading on C#/.NET, Oracle and SQL Server.
-- **Online billing for a natural gas utility:** Moved field billing from offline to online, at a scale of tens of thousands of invoices a month. Built the Casio IT-9000 handheld client and the server side. [Read the case study](https://github.com/suleymangunel/OnlineBillingMobileClient).
+- **Online billing for a natural gas utility:** I moved field billing from offline to online, at a scale of tens of thousands of invoices a month, and wrote both the Casio IT-9000 handheld client and the server side. That freed the company from the monthly licence and support fees it had been paying for another vendor's offline system. The device wasn't on sale in Turkey yet, so I asked Casio's Turkish distributor for a prototype and became the first in the country to put it to commercial use. Other distribution companies got in touch with us afterwards. [Read the story](https://github.com/suleymangunel/OnlineBillingMobileClient).
 - **Infrastructure:** virtualization (Hyper-V, VMware) and high-availability setups for enterprise deployments.
 - **Field devices:** mobile and handheld software since the Windows Mobile days, including [SIMan](https://github.com/suleymangunel/SIMan), a SIM card manager.
 
